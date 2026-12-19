@@ -16,10 +16,11 @@ class ParkingSystem:
             if self.medium > 0:
                 self.medium -= 1
                 return True
-            return False  # Indented inside elif carType == 2
+            return False  
+
 
         elif carType == 3:
             if self.small > 0:
-                self.small -= 1  # Indented inside if self.small > 0
+                self.small -= 1  
                 return True
             return False
